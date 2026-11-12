@@ -1,1 +1,8 @@
-Welcome to the smart-todo-srs wiki!
+# Трекер тренировок — документация проекта
+
+Приложение для планирования тренировок и учёта подходов, повторений и весов.
+
+- [Техническое задание](https://github.com/KirillS997/workout-tracker-srs/wiki/Техническое-задание) — лабораторная работа №1
+- [План проекта](https://github.com/KirillS997/workout-tracker-srs/wiki/План-проекта) — лабораторная работа №2
+- [Диаграмма Ганта (Roadmap)](https://github.com/users/KirillS997/projects/1/views/2)
+- [Беклог (Issues)](https://github.com/KirillS997/workout-tracker-srs/issues)
